@@ -7,9 +7,9 @@
 ---
 
 ## 🎯 Sobre mim  
-💻 Profissional de infraestrutura, apaixonado por tecnologia e otimização de sistemas.  
-🔧 Trabalho com **Windows & Linux**, automação e monitoramento.  
-📚 Atualmente estudando **Python** para automação e análise de dados.  
+Sou Wellington Oliveira, analista de infraestrutura com foco em administração de ambientes Windows
+e Linux, automação de servidores e monitoramento com Zabbix e Grafana. Neste perfil, compartilho
+meu homelab com Docker, scripts de administração e estudos de AWS
 
 ---
 
