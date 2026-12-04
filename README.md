@@ -7,9 +7,7 @@
 ---
 
 ## 🎯 Sobre mim  
-Sou Wellington Oliveira, analista de infraestrutura com foco em administração de ambientes Windows
-e Linux, automação de servidores e monitoramento com Zabbix e Grafana. Neste perfil, compartilho
-meu homelab com Docker, scripts de administração e estudos de AWS
+Sou Wellington Oliveira, analista de infraestrutura com foco em administração de ambientes Windows e Linux, automação de servidores e monitoramento com Zabbix e Grafana. Neste perfil, compartilho meu [homelab com Docker](https://github.com/wellingt0n-0liveira/docker-ubuntu-config), [scripts de administração](https://github.com/wellingt0n-0liveira/shellscript) e [estudos de AWS](https://github.com/wellingt0n-0liveira/daws).
 
 ---
 
